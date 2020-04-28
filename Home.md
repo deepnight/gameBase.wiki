@@ -11,3 +11,7 @@ Even if it's simple, it's actually the exact same engine I used to create Dead C
 Please follow this tutorial to learn everything about it:
 
 https://deepnight.net/tutorial/using-my-gamebase-to-create-a-heaps-game/
+
+For localization, please see this guide:
+
+https://deepnight.net/tutorial/part-4-localize-texts-using-po-files/
